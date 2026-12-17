@@ -12,20 +12,24 @@
 ## Investigate Project Structure
 Part 1: Answer the questions:  
 1. Look at `index.html`, what do you think `<ul>` and `<li>` do?
+ul represents a list of items and li is singular list item.
+
 
 2. Where are the images located? Write the path:  
+They are located in the static/images folder. 
+Opening it will show every individual picture within the folder.
 
 
 3. Fill in the comments below about what each folder is for:
 ```text
 flask-show-and-tell/
-├── app.py              # 
-├── requirements.txt    # 
-├── static/             #
-│   └── images/         # 
-└── templates/          #
-    ├── index.html      # 
-    └── mspaulino.html  # 
+├── app.py              # Flask code for URL routes
+├── requirements.txt    # Libraries / Imports for the project
+├── static/             # A folder that contains pictures
+│   └── images/         # indivdual pictures for Show and Tell
+└── templates/          # A folder that stores all HTML files.
+    ├── index.html      # My HTML code
+    └── mspaulino.html  # Ms. Paulino's HTML code
 ```
 
 # Part 1: Create routes
